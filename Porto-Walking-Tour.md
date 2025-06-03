@@ -1,5 +1,7 @@
 Welcome to the 25-06-Porto wiki!
 
+[ChatGPT Walking Map](https://porto-north-portugal.com/porto-guide/porto-walking-tour-self-guided-1-day-foot.html)
+
 Absolutely! Here's a one-day sightseeing itinerary in Porto that covers the city's highlights, mixes history, views, culture, and great food—all at a relaxed but efficient pace:
 
 You said:
